@@ -78,6 +78,6 @@ If you use this code, please cite the MVMD paper above, and this repository.
 
 [Sabrine Bendimerad](https://sbendimerad.github.io). Developed for my Master's thesis, [*Improved multifractal analysis of brain oscillations in MEG time series*](https://github.com/sbendimerad/mfa-internship/blob/main/report/Bendimerad_2025_MSc_thesis_multifractal_MEG.pdf) (Université Paris-Saclay / CentraleSupélec, 2025). 
 
-Supervised by [Dr. Philippe Ciuci(](https://github.com/philouc)
+Supervised by [Dr. Philippe Ciuciu](https://github.com/philouc)
 
 Licence: [MIT](LICENSE).
